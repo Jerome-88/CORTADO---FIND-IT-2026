@@ -1,4 +1,8 @@
-# 🛡️ NIRBAYA: Hybrid-Resilient Disaster Mitigation AI
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jerome-88/CORTADO---FIND-IT-2026/main/public/logo_nirbaya.png" alt="Logo NIRBAYA" width="200">
+  <h1>NIRBAYA</h1>
+</p>
+
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-green.svg)](https://fastapi.tiangolo.com/)
